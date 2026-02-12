@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JsonAesEncryption", "JsonAesEncryption\JsonAesEncryption.csproj", "{986828DB-A92C-43A3-8A2C-9A71ABB13F68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{986828DB-A92C-43A3-8A2C-9A71ABB13F68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{986828DB-A92C-43A3-8A2C-9A71ABB13F68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{986828DB-A92C-43A3-8A2C-9A71ABB13F68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{986828DB-A92C-43A3-8A2C-9A71ABB13F68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {472A9E8D-F7BF-4930-8AD2-3DBA564254E7}
+	EndGlobalSection
+EndGlobal
